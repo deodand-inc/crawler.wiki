@@ -2,11 +2,11 @@ procedures for a turn that the 'DM' checks:
 
 1. Roll for wandering **monster**(1d6: on a 1 an **encounter** occurs)
 1. party actions
-    2. movement
-    2. entering rooms
-    2. listening
-    2. searching
-    2. other
+1. 1. movement
+1. 1. entering rooms
+1. 1. listening
+1. 1. searching
+1. 1. other
 1. If monsters are:
     3. not encountered the turn ends.
     3. encountered, DM rolls **Number Appearing**
