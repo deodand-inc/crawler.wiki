@@ -8,8 +8,8 @@ procedures for a turn that the 'DM' checks:
     * searching
     * other
 1. If monsters are:
-    3. not encountered the turn ends.
-    3. encountered, DM rolls **Number Appearing**
+    * not encountered the turn ends.
+    * encountered, DM rolls **Number Appearing**
 1. DM rolls 2d6 to determine distance ((2d6)*10) // distance measured in ft.
 1. DM rolls 1d6 for both monsters and party to check for surprise 
 1. DM rolls 2d6 for monster **reaction**
