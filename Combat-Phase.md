@@ -1,12 +1,12 @@
-Combat phase can be entered when an **encounter** occurs during the:
-    * exploration phase
-    * overworld phase
+Combat phase can be entered when an **encounter** occurs during:
+* exploration phase
+* overworld phase
 
 ### combat sequence
 1. each side rolls initiative (1d6)
-1. highest roll acts first
+1. highest initiative roll acts first
     * a tie means action resolution occurs simultaneously
-    1. if required, check morale
+    1. if required, check **morale**
     2. movement per round (only **defensive movement** for those meleed)
     3. missile fire combat:
         1. choose targets
