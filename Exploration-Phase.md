@@ -18,11 +18,11 @@ procedures for a turn that the 'DM' checks:
     * if one side runs away, the DM checks **Chance of Evasion** and **pursuit**
     * if combat begins, the game enters a **Combat Phase**
 1. End of Turn. DM checks character's:
-1. 1. 1.    remaining hit points
-1. 1. 1.    whether or not the party needs to rest
-1. 1. 1.    changes to the party's **Marching Order**
-1. 1. 1.    changes to possessions
-1. 1. 1.    **encumbrance**
-1. 1. 1.    light sources
-1. 1. 1.    **Spell** durations
-1. 1. 1.    total time spent in dungeon
+1. remaining hit points
+1. whether or not the party needs to rest
+1. changes to the party's **Marching Order**
+1. changes to possessions
+1. **encumbrance**
+1. light sources
+1. **Spell** durations
+1. total time spent in dungeon
