@@ -2,7 +2,7 @@ procedures for a turn that the 'DM' checks:
 
 1. 1. Roll for wandering **monster**(1d6: on a 1 an **encounter** occurs)
 1. 2. party actions
-1. *movement
+1. * movement
 1. *entering rooms
 1. *listening
 1. *searching
