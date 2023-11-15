@@ -16,7 +16,7 @@ procedures for a turn that the 'DM' checks:
 1. party and monster react:
     * if both sides are willing to talk: DM rolls for monster reactions and initiative as necessary
     * if one side runs away, the DM checks **Chance of Evasion** and **pursuit**
-    * if combat begins, the game enters a **Combat Phase**
+    * if combat begins, the game enters a [**combat phase**](https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence)
 1. End of Turn. DM checks character's:
     1. remaining hit points
     2. whether or not the party needs to rest
