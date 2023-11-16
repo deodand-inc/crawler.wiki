@@ -20,3 +20,11 @@ Combat phase can be entered when an **encounter** occurs during:
 1. DM handles surrenders, retreats as they occur
 
 These steps are repeated as many times as necessary to finish the melee. Once combat is no longer relevant, return to **exploration phase**
+
+## Defensive Movement
+Once engaged in melee only these forms of movement are allowed by any opponent/side
+* before initiative the intent to use defensive movement must be announced
+    * Fighting Withdrawal: back up slowly, the entity is limited to 1/2 their movement rate per round. Not possible when entities/terrain are behind. The entity can still attack if after using fighting withdrawal they are still in range of an opponent.
+    * Retreat: backwards movement of over 1/2 movement rate is considered a retreat. Attacks against those retreating receive a +2 to hit! The retreater cannot attack this round once electing to retreat. 
+
+Meleed entities that slay all of their opponents are no longer meleed.
