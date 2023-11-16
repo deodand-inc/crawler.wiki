@@ -25,3 +25,11 @@ Surprise is only checked once per turn when a monster is first encountered.
 If both sides are surprised, the surprise cancels out, and neither side moves nor fights that round.
 If one side surprises the other, those not surprised may move and attack the first round, and the surprised enemy may not.
 If neither side is surprised, it is necessary to determine which side takes the initiative for that round and acts first.
+
+## monster reaction
+dice roll - reaction
+    * 2 immediate attack enter [**combat phase**](https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence)
+    * 3-5 hostile, possible attack
+    * 6-8 uncertain, monster confused
+    * 9-11 no attack, monster leaves or considers offers
+    * 12 enthusiastic friendship
