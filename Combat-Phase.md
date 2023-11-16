@@ -2,7 +2,7 @@ Combat phase can be entered when an **encounter** occurs during:
 * exploration phase
 * overworld phase
 
-### combat sequence
+## combat sequence
 1. each side rolls initiative (1d6)
 1. highest initiative roll acts first
     * a tie means action resolution occurs simultaneously
@@ -28,3 +28,21 @@ Once engaged in melee only these forms of movement are allowed by any opponent/s
     * Retreat: backwards movement of over 1/2 movement rate is considered a retreat. Attacks against those retreating receive a +2 to hit! The retreater cannot attack this round once electing to retreat. 
 
 Meleed entities that slay all of their opponents are no longer meleed.
+
+## How to Attack
+
+in combat an attack can be made with a spell, ranged weapon, or melee weapon.
+Party characters only attack once.
+
+#### Spell attacks
+* automatically hit if in range or area of affect.
+* targets of specific spells must roll a saving throw.
+
+#### Missile fire attacks
+* if (1d20 + DexModifer + Range + Cover + Magic) => AC;
+    * then ((Entity)HitPoints - (RollWeaponDamage))
+
+#### Melee attacks
+* if (1d20 + StrModifer + MagicWeapon) => AC;
+    * then ((Entity)HitPoints - (RollWeaponDamage + StrModifer + MagicWeapon)
+
