@@ -13,6 +13,28 @@ if a monster is encountered, DM rolls **Number Appearing**
     * if one side runs away, the DM checks **Chance of Evasion** and **pursuit**
     * if combat begins, the game enters a [**combat phase**](https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence)
 
+## Party Actions
+once reactions are determined and the combat phase has not been entered each side will act. 
+* fight - enter [**combat phase**](https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence)
+* talk - the party can ask questions, make bold statements, and otherwise react to the monster. The efficacy of this will depend on shared language. Talking may make the encounter peaceful (mutual agreement), hurried (one side runs away) or violent ([**combat phase**](https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence)). 
+* run away - if the monster does not follow the encounter is over. If the monster makes chase the party will have to evade.
+* wait - this will forfeit the round to the monster, depending on reaction this can be 
+* other - actions that will not be considered hostile can be made without degrading the monster reaction. Casting spells or moving about the room can frequently be considered hostile by most monsters.
+
+## evasion
+if movement rate of evading side is faster than its opposition evasion is automatic.
+This is only true if the evading side is not forced to stop, ie blocked route. 
+This is all only true if combat phase has not begun. 
+
+If the monsters run away from the party, the party must decide whether or not to pursue. 
+
+If the party is slower than the monster, the monster will respond based on its reaction result.
+* 100% chance of pursuit on a roll of 2
+* 75% chance of pursuit on a roll of 3 to 5
+* 50% chance of pursuit on a roll of 6 to 8
+* no chance of pursuit on rolls from 9 to 11
+* 25% chance of pursuit on a roll of 12 (they really want to be friends!!!) the monster will pursue but not make a fight action 
+
 ## time
 when an encounter occurs turns change to rounds. Each round is 10 seconds. There are 60 rounds in a turn.
 
