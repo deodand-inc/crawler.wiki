@@ -28,7 +28,7 @@ If neither side is surprised, it is necessary to determine which side takes the 
 
 ## monster reaction
 * 2d6 dice roll result reaction
-    * **2** _immediate attack enter_ [**combat phase**]((https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence))
+    * **2** _immediate attack enter_ [**combat phase**](https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence)
     * **3 to 5** _hostile, possible attack_
     * **6 to 8** _uncertain, monster confused_
     * **9 to 11** _no attack, monster leaves or considers offers_
