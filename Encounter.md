@@ -27,9 +27,9 @@ If one side surprises the other, those not surprised may move and attack the fir
 If neither side is surprised, it is necessary to determine which side takes the initiative for that round and acts first.
 
 ## monster reaction
-dice roll - reaction
-    * 2 immediate attack enter [**combat phase**](https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence)
-    * 3-5 hostile, possible attack
-    * 6-8 uncertain, monster confused
-    * 9-11 no attack, monster leaves or considers offers
-    * 12 enthusiastic friendship
+* 2d6 dice roll result reaction
+    * **2** _immediate attack enter_
+    * **3 to 5** _hostile, possible attack_
+    * **6 to 8** _uncertain, monster confused_
+    * **9 to 11** _no attack, monster leaves or considers offers_
+    * **12** _enthusiastic friendship_
