@@ -51,6 +51,17 @@ If the party is slower than the monster, the monster will respond based on its r
 * no chance of pursuit on rolls from 9 to 11
 * 25% chance of pursuit on a roll of 12 (they really want to be friends!!!) the monster will pursue but not make a fight action 
 
+## pursuit
+if pursuit occurs
+* time is counted in rounds
+* movement for both sides is considered running 
+* monsters chase only as long as characters from the party are in sight
+* the party may drop possessions to slow pursuit 
+    * unintelligent monsters will stop to eat food 50% of the time
+    * intelligent monsters will stop to pick up treasure 50% of the time
+    * burning oil will slow/stop monsters with any self preservation 
+    * other items will have affects that may cause damage or slow movement 
+
 ## time
 when an encounter occurs turns change to rounds. Each round is 10 seconds. There are 60 rounds in a turn.
 
