@@ -27,9 +27,9 @@ Progression in Crawler will still have level unlockable class abilities. But the
 
 ## capturing the feeling of the game ##
 
-_Morale has crumbled and the party flees the dungeon. The few survivors realise that their only rations are miles below where they left them. As hunger kicks in the party gathers what it can in the journey back to town. Starvation sets in and party members die left right and centre. It is a miracle that any of you make it back to town._
+_"Morale has crumbled and the party flees the dungeon. The few survivors realise that their only rations are miles below where they left them. As hunger kicks in the party gathers what it can in the journey back to town. Starvation sets in and party members die left right and centre. It is a miracle that any of you make it back to town."_
 
-_Your party has successfully carved a kingdom for itself. Every wall, trap and cranny of your stronghold was designed and paid for by the exploits of the party. In your last journey you discovered an ancient vault that was never before opened. A terrible weapon was activated that is now scouring the land. As your kingdom is destroyed, a select few of the party climb into the mysterious statis chambers. These were also discovered on your adventures into the depths. Those who do not enter the statis chambers are destroyed along with the rest of the population. The statis chambers open a thousand years later, the world has changed. The party must start again in this strange world._
+_"Your party has successfully carved a kingdom for itself. Every wall, trap and cranny of your stronghold was designed and paid for by the exploits of the party. In your last journey you discovered an ancient vault that was never before opened. A terrible weapon was activated that is now scouring the land. As your kingdom is destroyed, a select few of the party climb into the mysterious statis chambers. These were also discovered on your adventures into the depths. Those who do not enter the statis chambers are destroyed along with the rest of the population. The statis chambers open a thousand years later, the world has changed. The party must start again in this strange world."_
 
-_A world is generated that simulates a 21st century post apocalyptic scenario at some point in its history. Ruins contain guns, and some of the greatest chiefs have these powerful artefacts._
+_"A world is generated that simulates a 21st century post apocalyptic scenario at some point in its history. Ruins contain guns, and some of the greatest chiefs have these powerful artefacts."_
 
