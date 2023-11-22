@@ -20,6 +20,9 @@ Template:
 * TreasureType
 * Alignment
 
+For example:
+| Acolyte | 
+
 ## Party characters
 These are either created by the player or hired during play. These characters are all generated with the class system.
 
