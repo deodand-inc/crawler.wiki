@@ -117,6 +117,7 @@ Score Values will have different effects
 ## Saving Throws
 
 | Class | Death Ray or Poison | Magic Wand | Paralysis or turn to Stone | Dragon Breath | Rods, Staves or spells |
+|-------|-------|-------|-------|-------|-------|
 | Normal Man | 14 | 15 | 16 | 17 | 17 |
 | Clerics | 11 | 12 | 14 | 16 | 15 |
 | Dwarves & Halflings | 10 | 11 | 12 | 13 | 14 |
