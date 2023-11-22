@@ -84,9 +84,9 @@ Score Values will have different effects
 |Wis 16-17 | +2 |
 |Wis 18 | +3 |
 
-|Dexterity score | adjustments to Missle Fire "to hit" rolls |
+|Dexterity score | adjustments to Missile Fire "to hit" rolls and AC adjustments | 
 |-------|-------|
-|Dex 3 | -3 |
+|Dex 3 | -3 | 
 |Dex 4-5 | -2 |
 |Dex 6-8 | -1 |
 |Dex 9-12 | no adjustments |
@@ -94,8 +94,37 @@ Score Values will have different effects
 |Dex 16-17 | +2 |
 |Dex 18 | +3 |
 
-## Wandering Monsters
+|Constitution score | Hit point adjustments per hit die | 
+|-------|-------|
+|Con 3 | -3 | 
+|Con 4-5 | -2 |
+|Con 6-8 | -1 |
+|Con 9-12 | no adjustments |
+|Con 13-15 | +1 |
+|Con 16-17 | +2 |
+|Con 18 | +3 |
 
+|Charisma score | Adjustment to Reactions | Maximum number of retainers | Morale of retainers | 
+|-------|-------|-------|-------|
+|Cha 3 | -2 | 1 | 4 |
+|Cha 4-5 | -1 | 2 | 5 |
+|Cha 6-8 | -1 | 3 | 6 |
+|Cha 9-12 | 0 | 4 | 7 |
+|Cha 13-15 | +1 | 5 | 8 |
+|Cha 16-17 | +2 | 6 | 9 |
+|Cha 18 | +2 | 7 | 10 |
 
+## Saving Throws
+
+| Class | Death Ray or Poison | Magic Wand | Paralysis or turn to Stone | Dragon Breath | Rods, Staves or spells |
+| Normal Man | 14 | 15 | 16 | 17 | 17 |
+| Clerics | 11 | 12 | 14 | 16 | 15 |
+| Dwarves & Halflings | 10 | 11 | 12 | 13 | 14 |
+| Elves | 12 | 13 | 13 | 15 | 15 |
+| Fighters | 12 | 13 | 14 | 15 | 16 | 
+| Magic-Users | 13 | 14 | 13 | 16 | 15 |
+| Thieves | 13 | 14 | 13 | 16 | 15 |
+
+##  
 
 ## 
