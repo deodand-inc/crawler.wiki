@@ -22,12 +22,13 @@ once reactions are determined and the combat phase has not been entered each sid
 * other - actions that will not be considered hostile can be made without degrading the monster reaction. Casting spells or moving about the room can frequently be considered hostile by most monsters.
 
 ## monster reaction
-* 2d6 dice roll result reaction
-    * **2** _immediate attack enter_ [**combat phase**](https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence)
-    * **3 to 5** _hostile, possible attack_
-    * **6 to 8** _uncertain, monster confused_
-    * **9 to 11** _no attack, monster leaves or considers offers_
-    * **12** _enthusiastic friendship_
+| 2d6 result | reaction |
+|-------|-------|
+| 2 | enter [**combat phase**](https://github.com/deodand-inc/crawler/wiki/Combat-Phase#combat-sequence) |
+| 3-5 | hostile, possible attack |
+| 6-8 | uncertain, monster confused | 
+| 9-11 | no attack, monster leaves or considers offers |
+| 12 | enthusiastic friendship |
 
 ## running
 running characters move at 3x their normal movement rate per round.
@@ -45,11 +46,16 @@ This is all only true if combat phase has not begun.
 If the monsters run away from the party, the party must decide whether or not to pursue. 
 
 If the party is slower than the monster, the monster will respond based on its reaction result.
-* 100% chance of pursuit on a roll of 2
-* 75% chance of pursuit on a roll of 3 to 5
-* 50% chance of pursuit on a roll of 6 to 8
-* no chance of pursuit on rolls from 9 to 11
-* 25% chance of pursuit on a roll of 12 (they really want to be friends!!!) the monster will pursue but not make a fight action 
+
+| Chance of pursuit | Monster reaction roll |
+|-------|-------|
+| 100% | 2 |
+| 75% | 3-5 |
+| 50% | 6-8 |
+| 0% | 9-11 |
+| 25% | 12 (they really want to be friends!!!) |
+ 
+On a roll of 12 the monster will pursue but not make a fight action, this could lead to some interesting situations
 
 ## pursuit
 if pursuit occurs
