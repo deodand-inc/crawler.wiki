@@ -53,4 +53,8 @@ A component is an element that an entity has that will effect events it is invol
 | Swarm | can occupy the same 10ft space with more of its kind. Can enter and remain in the same square as other entities |
 | SwarmConfusion | if at least 10 of this entity enter the square of a target the target gets -2 to attack rolls and saves and cant cast spells. |
 | Flighty | Checks morale every round |
-| BearHug | if TargetEntity is hit by both prior Claw attacks this round 
+| BearHug | if TargetEntity is hit by both prior Claw attacks this round this entity automatically does 2d8 damage |
+| ParentalInstinct | will protect Child with life. Will otherwise only attack if cornered. |
+| Parent | has Child pairing |
+| Child | has Parent, will follow and stay close to parent if possible. |
+| 
