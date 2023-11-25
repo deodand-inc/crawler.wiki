@@ -57,4 +57,7 @@ A component is an element that an entity has that will effect events it is invol
 | ParentalInstinct | will protect Child with life. Will otherwise only attack if cornered. |
 | Parent | has Child pairing |
 | Child | has Parent, will follow and stay close to parent if possible. |
-| 
+| KeenSmell | can track entities by the smell of blood and food |
+| Swimmer | can move through water and will not drown in deep water |
+| SnowWalk | ignores speed penalty of snow |
+|
