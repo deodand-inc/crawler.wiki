@@ -9,3 +9,21 @@ There's a tutorial [here](https://www.youtube.com/watch?v=QRr_P_uqz8w) that give
 In essence, each entity would have its own `AStarGrid2D` node that represents its knowledge of the space it's navigating. The size of this grid would always be equal to the maximum size of the zone. But whether each point is solid (read: passable) would be determined by the light radius of the entity.
 
 So initially, their A* grid would just contain information about the tiles that they've seen. When the time comes for an entity to move towards a desired point, we'd move them step by step, and if the tile they're moving to is not one they already know about, we'd query the parent `TileMap` to see whether there is an obstacle there and update their A* grid at the end of their turn. If there is an obstacle there, then there turn would be cut short, and they'd have to create a new path to their destination on their next turn.
+
+```pseudocode
+def my_turn():
+  # Imagine this function returns the desired position for this entity
+  # based on AI goals
+  target = get_target()
+  # Get the path to the desired location - an array of Vector2s
+  path = astar.get_point_path(tilemap.to_global(target))
+  for (v2 in path):
+    # If the node here is solid then mark it as such on our
+    # A* grid and end the turn
+    if (tilemap.node_at_point(v2).is_collidable):
+      astar.set_point_solid(v2, true)
+      return;
+    # Otherwise, move this entity to the next position and 
+    # continue iterating
+    this.position = tilemap.to_local(v2)
+```
